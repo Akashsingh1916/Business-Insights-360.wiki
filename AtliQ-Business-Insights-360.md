@@ -1,3 +1,5 @@
+# AtliQ Business Insights 360
+
 ## Project Overview
 
 AltiQ Hardware, a fast-growing company expanding globally, specializes in selling computers and accessories through three main channels: retailers, direct sales, and distributors.
